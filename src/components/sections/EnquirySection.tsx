@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import type { FormEvent } from "react";
 // import { useState, FormEvent } from "react";
 import { MessageCircle, Send, CheckCircle, AlertCircle } from "lucide-react";
 import AnimatedSection from "@/components/ui/AnimatedSection";
